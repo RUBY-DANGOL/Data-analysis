@@ -1,0 +1,42 @@
+Disease,Total_Unique_Symptoms,Top_1_Symptom,Top_1_Freq%,Top_2_Symptom,Top_2_Freq%,Top_3_Symptom,Top_3_Freq%,Top_4_Symptom,Top_4_Freq%,Top_5_Symptom,Top_5_Freq%
+(vertigo) Paroymsal  Positional Vertigo,6,unsteadiness,95.0%,headache,95.0%,loss_of_balance,95.0%,vomiting,95.0%,nausea,95.0%
+AIDS,4,high_fever,95.0%,extra_marital_contacts,90.0%,patches_in_throat,90.0%,muscle_wasting,90.0%,,
+Acne,4,skin_rash,95.0%,blackheads,90.0%,scurring,90.0%,pus_filled_pimples,90.0%,,
+Alcoholic hepatitis,7,abdominal_pain,95.0%,fluid_overload,95.0%,distention_of_abdomen,95.0%,yellowish_skin,95.0%,swelling_of_stomach,95.0%
+Allergy,4,watering_from_eyes,90.0%,chills,90.0%,continuous_sneezing,90.0%,shivering,90.0%,,
+Arthritis,5,painful_walking,95.0%,swelling_joints,95.0%,movement_stiffness,95.0%,stiff_neck,95.0%,muscle_weakness,95.0%
+Bronchial Asthma,6,high_fever,95.0%,family_history,95.0%,breathlessness,95.0%,mucoid_sputum,95.0%,fatigue,90.0%
+Cervical spondylosis,5,neck_pain,95.0%,loss_of_balance,95.0%,dizziness,95.0%,weakness_in_limbs,90.0%,back_pain,90.0%
+Chicken pox,11,malaise,100.0%,red_spots_over_body,100.0%,lethargy,95.0%,skin_rash,95.0%,swelled_lymph_nodes,95.0%
+Chronic cholestasis,7,abdominal_pain,95.0%,loss_of_appetite,95.0%,itching,95.0%,yellowing_of_eyes,95.0%,yellowish_skin,95.0%
+Common Cold,17,loss_of_smell,100.0%,congestion,100.0%,chest_pain,100.0%,throat_irritation,100.0%,sinus_pressure,100.0%
+Dengue,14,loss_of_appetite,100.0%,headache,100.0%,back_pain,100.0%,pain_behind_the_eyes,100.0%,nausea,100.0%
+Diabetes ,10,increased_appetite,100.0%,polyuria,100.0%,excessive_hunger,95.0%,weight_loss,95.0%,restlessness,95.0%
+Dimorphic hemmorhoids(piles),5,irritation_in_anus,95.0%,constipation,95.0%,bloody_stool,95.0%,pain_during_bowel_movements,95.0%,pain_in_anal_region,95.0%
+Drug Reaction,5,itching,95.0%,burning_micturition,90.0%,stomach_pain,90.0%,skin_rash,90.0%,spotting_ urination,90.0%
+Fungal infection,4,skin_rash,90.0%,itching,90.0%,dischromic _patches,90.0%,nodal_skin_eruptions,90.0%,,
+GERD,6,stomach_pain,95.0%,cough,95.0%,chest_pain,95.0%,vomiting,90.0%,ulcers_on_tongue,90.0%
+Gastroenteritis,4,diarrhoea,95.0%,dehydration,90.0%,sunken_eyes,90.0%,vomiting,90.0%,,
+Heart attack,4,chest_pain,95.0%,breathlessness,90.0%,sweating,90.0%,vomiting,90.0%,,
+Hepatitis B,12,receiving_unsterile_injections,100.0%,yellowing_of_eyes,100.0%,malaise,100.0%,receiving_blood_transfusion,100.0%,yellow_urine,95.0%
+Hepatitis C,6,fatigue,95.0%,loss_of_appetite,95.0%,family_history,95.0%,yellowish_skin,95.0%,nausea,95.0%
+Hepatitis D,9,abdominal_pain,95.0%,loss_of_appetite,95.0%,dark_urine,95.0%,yellowing_of_eyes,95.0%,yellowish_skin,95.0%
+Hepatitis E,13,abdominal_pain,100.0%,loss_of_appetite,100.0%,coma,100.0%,stomach_bleeding,100.0%,yellowing_of_eyes,100.0%
+Hypertension ,5,lack_of_concentration,95.0%,loss_of_balance,95.0%,chest_pain,90.0%,headache,90.0%,dizziness,90.0%
+Hyperthyroidism,11,abnormal_menstruation,100.0%,muscle_weakness,100.0%,irritability,100.0%,sweating,95.0%,weight_loss,95.0%
+Hypoglycemia,12,slurred_speech,100.0%,excessive_hunger,100.0%,irritability,100.0%,palpitations,100.0%,nausea,95.0%
+Hypothyroidism,13,abnormal_menstruation,100.0%,depression,100.0%,brittle_nails,100.0%,swollen_extremeties,100.0%,enlarged_thyroid,100.0%
+Impetigo,5,skin_rash,95.0%,yellow_crust_ooze,95.0%,blister,95.0%,red_sore_around_nose,95.0%,high_fever,85.0%
+Jaundice,8,abdominal_pain,95.0%,itching,95.0%,dark_urine,95.0%,vomiting,95.0%,weight_loss,95.0%
+Malaria,8,muscle_pain,100.0%,chills,95.0%,headache,95.0%,sweating,95.0%,vomiting,95.0%
+Migraine,9,acidity,95.0%,depression,95.0%,blurred_and_distorted_vision,95.0%,irritability,95.0%,indigestion,95.0%
+Osteoarthristis,6,hip_joint_pain,95.0%,joint_pain,95.0%,knee_pain,95.0%,painful_walking,95.0%,swelling_joints,95.0%
+Paralysis (brain hemorrhage),4,altered_sensorium,95.0%,headache,90.0%,weakness_of_one_body_side,90.0%,vomiting,90.0%,,
+Peptic ulcer diseae,6,abdominal_pain,95.0%,passage_of_gases,95.0%,internal_itching,95.0%,vomiting,95.0%,indigestion,90.0%
+Pneumonia,11,rusty_sputum,100.0%,fast_heart_rate,100.0%,chest_pain,100.0%,phlegm,95.0%,sweating,95.0%
+Psoriasis,6,small_dents_in_nails,95.0%,inflammatory_nails,95.0%,joint_pain,95.0%,skin_peeling,95.0%,skin_rash,95.0%
+Tuberculosis,16,loss_of_appetite,100.0%,blood_in_sputum,100.0%,chest_pain,100.0%,malaise,100.0%,yellowing_of_eyes,100.0%
+Typhoid,11,high_fever,100.0%,fatigue,100.0%,chills,100.0%,vomiting,95.0%,toxic_look_(typhos),95.0%
+Urinary tract infection,4,bladder_discomfort,95.0%,continuous_feel_of_urine,95.0%,burning_micturition,90.0%,foul_smell_of urine,85.0%,,
+Varicose veins,7,fatigue,95.0%,cramps,95.0%,bruising,95.0%,prominent_veins_on_calf,95.0%,swollen_legs,95.0%
+hepatitis A,11,yellowing_of_eyes,100.0%,muscle_pain,100.0%,mild_fever,100.0%,nausea,95.0%,yellowish_skin,95.0%
